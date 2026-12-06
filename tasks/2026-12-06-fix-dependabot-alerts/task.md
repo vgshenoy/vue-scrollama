@@ -1,5 +1,5 @@
 ---
-status: review
+status: done
 created: 2026-12-06
 owner: claude
 pr:
